@@ -7,9 +7,9 @@ Sou Desenvolvedor de Software Full Stack na [BCR-CX](https://www.bcrcx.com/) e f
 - 🤖 Uso ferramentas de IA como aceleradores de produtividade, com foco em especificações claras e desenvolvimento orientado por requisitos (SDD).
 - 🛠️ Valorizo código legível, testes, documentação e boas práticas de engenharia.
 
-### Projetos em destaque
+### Minha empresa
 
-- 🚀 **[Gênese](https://github.com/Matheus904-12/genese-showcase)**: empresa de produtos de software, [site](https://genese-site.vercel.app).
+- 🚀 **[Gênese](https://github.com/Matheus904-12/genese-showcase)**: empresa que cria e mantém os próprios produtos de software, na web e no aplicativo. [Conheça o site](https://genese-site.vercel.app).
 
 ### Tecnologias
 
@@ -25,6 +25,6 @@ Sou Desenvolvedor de Software Full Stack na [BCR-CX](https://www.bcrcx.com/) e f
 ### Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--lucindo-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-lucindo-b35b68190)
-[![Gênese](https://img.shields.io/badge/G%C3%AAnese-genese--site-111827)](https://genese-site.vercel.app)
+[![Gênese](https://img.shields.io/badge/G%C3%AAnese-site-111827)](https://genese-site.vercel.app)
 
-📫 Fique à vontade para explorar os projetos e trocar ideias.
+📫 Fique à vontade para conhecer a Gênese e trocar ideias.
