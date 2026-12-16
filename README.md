@@ -9,7 +9,7 @@ Sou Desenvolvedor de Software Full Stack na @BCR.CX.
 
 ### Projetos em destaque
 
-- **[Pontual](https://github.com/Matheus904-12/genese-showcase)**: cobrança por Pix e WhatsApp para MEI e autônomo, [no ar](https://www.pontual.studio).
+- **[Pontual](https://github.com/Matheus904-12/pontual-showcase)**: cobrança por Pix e WhatsApp para MEI e autônomo, [no ar](https://www.pontual.studio).
 - **[Gênese](https://github.com/Matheus904-12/genese-site)**: empresa de produtos de software, [site](https://genese-site.vercel.app).
 - **[WeatherAPI](https://github.com/Matheus904-12/WeatherAPI)**: API de clima com Arquitetura Hexagonal e DDD, com testes e CI.
 - **[engineering-playground](https://github.com/Matheus904-12/engineering-playground)**: laboratório de engenharia em Java e Spring Boot.
