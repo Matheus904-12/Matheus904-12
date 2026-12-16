@@ -1,6 +1,6 @@
 ### Olá, eu sou o Matheus Lucindo 👋
 
-Sou Desenvolvedor de Software Full Stack na [BCR-CX](https://www.bcrcx.com/) e fundador da [Gênese](https://github.com/Matheus904-12/genese-site).
+Sou Desenvolvedor de Software Full Stack na [BCR-CX](https://www.bcrcx.com/) e fundador da [Gênese](https://github.com/Matheus904-12/genese-showcase).
 
 - 💻 Trabalho com React, Next.js, TypeScript, Java e Spring Boot, do back-end à interface.
 - 🎓 Sou formado em Análise e Desenvolvimento de Sistemas na UMC/SENAI.
@@ -9,7 +9,7 @@ Sou Desenvolvedor de Software Full Stack na [BCR-CX](https://www.bcrcx.com/) e f
 
 ### Projetos em destaque
 
-- 🚀 **[Gênese](https://github.com/Matheus904-12/genese-site)**: empresa de produtos de software, [site](https://genese-site.vercel.app).
+- 🚀 **[Gênese](https://github.com/Matheus904-12/genese-showcase)**: empresa de produtos de software, [site](https://genese-site.vercel.app).
 
 ### Tecnologias
 
